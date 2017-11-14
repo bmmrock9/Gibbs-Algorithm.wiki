@@ -30,5 +30,6 @@ Sample y1 ∼p(y|x1), that is, from the conditional distribution Y |X =x1.
 Sample y2 ∼p(y|x2), that is, from the conditional distribution Y |X =x2.
 	Current state: (x2,y2) . . . 
 Repeat iterations 1 and 2, M times 
+Example:
 
 Applications:
