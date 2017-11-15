@@ -37,6 +37,9 @@ Sample y2 ∼p(y|x2), that is, from the conditional distribution Y |X =x2.
 Repeat iterations 1 and 2, M times 
 
 **Example:**
+A very good sample selection model is explained in below link with a suitable numerical and proper explanation. 
+http://www.computer-services.e.u-tokyo.ac.jp/p/cemano/research/DP/documents/coe-f-167.pdf
+
 
 **Applications:**
 Common Applications of Gibbs sampling: Basically Gibbs sampling can be used to sample in a situation where you know the distribution of some given parameters but you want the marginal inference.
