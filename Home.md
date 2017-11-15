@@ -36,6 +36,8 @@ Sample y2 ∼p(y|x2), that is, from the conditional distribution Y |X =x2.
 	Current state: (x2,y2) . . . 
 Repeat iterations 1 and 2, M times 
 
+**PROPERTIES OF GIBBS SAMPLING**
+While Gibbs sampling can be an effective means of deter- mining common motif patterns, it is important to keep in mind some of its properties in order to ensure proper use and analysis of results. The Gibbs sampler requires relatively large sets (on the order of 15 or more sequences) for weakly conserved patterns to reach statistical significance. Gibbs sampling is a heuristic and not an exhaustive search, so you are not guaranteed to reach an optimal value. How- ever, the sampling approach allows motif detection to move away from locally optimal solutions unlike expectation maximization approaches. In order for motifs to be detected, the user must specify an estimate for the width of the motifs, and how many motifs should be detected for the algorithm to perform the best. Gibbs sampling allows the user to view sub optimal results which may in themselves be meaningful. This approach is fast and sensitive, generally finding an optimized local alignment model for N sequences in N-linear time.
 **Example:**
 A very good sample selection model is explained in below link with a suitable numerical and proper explanation. 
 http://www.computer-services.e.u-tokyo.ac.jp/p/cemano/research/DP/documents/coe-f-167.pdf
@@ -45,3 +47,7 @@ http://www.computer-services.e.u-tokyo.ac.jp/p/cemano/research/DP/documents/coe-
 Common Applications of Gibbs sampling: Basically Gibbs sampling can be used to sample in a situation where you know the distribution of some given parameters but you want the marginal inference.
 Application in Medicine:
 Application in Bioinformatics:
+**MULITPLE ALIGNMENT USING GIBBS SAMPLING:** 
+One application of Gibbs sampling useful in computational molecular biology is the detection and alignment of locally conserved regions (motifs) in sequences of amino acids or
+nucleic acids assuming no prior information in the patterns or motifs (Thompson et al., 2003; Neuwald et al., 1995; Lawrence et al., 1993). Gibbs sampling strategies claim to be fast and sensitive, avoiding the problem that EM algo- rithms fall into as far as getting trapped by local optima. As an example, a set of 29 DNA sequences have been provided. These sequences contain sequences necessary for recogni- tion by erythroid transcription factors, most notably a six nucleotide GATA binding site.
+
