@@ -1,9 +1,8 @@
 Welcome to the Gibbs-Algorithm wiki!
 
 **Abstract:**
-* * * * Gibbs sampler becomes extremely popular statistical tool now a days for both applied and theoretical work.Here in this article we simply gives how and why Gibbs sampler works.Also we will provide the sample code with different research article related to the Gibbs sampler. We will discuss some important applications of it.
-
-****Introduction: **  **
+Gibbs sampler becomes extremely popular statistical tool now a days for both applied and theoretical work.Here in this article we simply gives how and why Gibbs sampler works.Also we will provide the sample code with different research article related to the Gibbs sampler. We will discuss some important applications of it.
+**Introduction**
 Gibbs Algorithm is for Sampling the where direct sampling techniques from the posterior is not possible.It is extremely useful for sampling multidimensional distributions.The basic problem of sampling is how to obtain samples from a probability distribution p(z).The beauty of Gibbs sampling is that it simpliﬁes a complex high-dimensional problem by breaking it down into simple, low-dimensional problems.Gibbs algorithm is basically based on MCMC(Markov Chain Monte Carlo) strategy, so we have to understand MCMC first.
 
 **Gibbs Sampling Requirements:**
