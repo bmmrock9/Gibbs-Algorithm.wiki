@@ -33,3 +33,6 @@ Repeat iterations 1 and 2, M times
 Example:
 
 Applications:
+Common Applications of Gibbs sampling: Basically Gibbs sampling can be used to sample in a situation where you know the distribution of some given parameters but you want the marginal inference.
+Application in Medicine:
+Application in Bioinformatics:
