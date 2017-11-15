@@ -7,6 +7,8 @@ Gibbs sampler becomes extremely popular statistical tool now a days for both app
 Gibbs Algorithm is for Sampling the where direct sampling techniques from the posterior is not possible.It is extremely useful for sampling multidimensional distributions.The basic problem of sampling is how to obtain samples from a probability distribution p(z).The beauty of Gibbs sampling is that it simpliﬁes a complex high-dimensional problem by breaking it down into simple, low-dimensional problems.Gibbs algorithm is basically based on MCMC(Markov Chain Monte Carlo) strategy, so we have to understand MCMC first.
 
 **MCMC(Markov Chain Monte Carlo):**
+MCMC is a general purpose technique for generating fair samples from a probability in high-dimensional space, using random numbers (dice) drawn from uniform probability in certain range.A Markov chain is designed to have π(x)being its stationary (or invariant) probability.
+
 
 **Markov Chain**
 Markov chain is a mathematical model for stochastic systems whose states, discrete or continuous, are governed by a transition probability. The current state in a Markov chain only depends on the most recent previous states, e.g. for a 1st order Markov chain
