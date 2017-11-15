@@ -47,6 +47,7 @@ http://www.computer-services.e.u-tokyo.ac.jp/p/cemano/research/DP/documents/coe-
 Common Applications of Gibbs sampling: Basically Gibbs sampling can be used to sample in a situation where you know the distribution of some given parameters but you want the marginal inference.
 Application in Medicine:
 Application in Bioinformatics:
+
 **MULITPLE ALIGNMENT USING GIBBS SAMPLING:** 
 One application of Gibbs sampling useful in computational molecular biology is the detection and alignment of locally conserved regions (motifs) in sequences of amino acids or
 nucleic acids assuming no prior information in the patterns or motifs (Thompson et al., 2003; Neuwald et al., 1995; Lawrence et al., 1993). Gibbs sampling strategies claim to be fast and sensitive, avoiding the problem that EM algo- rithms fall into as far as getting trapped by local optima. As an example, a set of 29 DNA sequences have been provided. These sequences contain sequences necessary for recogni- tion by erythroid transcription factors, most notably a six nucleotide GATA binding site.
