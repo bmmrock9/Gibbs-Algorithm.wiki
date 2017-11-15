@@ -89,9 +89,14 @@ http://www.computer-services.e.u-tokyo.ac.jp/p/cemano/research/DP/documents/coe-
 
 
 **Applications:**
-Common Applications of Gibbs sampling: Basically Gibbs sampling can be used to sample in a situation where you know the distribution of some given parameters but you want the marginal inference.
-Application in Medicine:
-Application in Bioinformatics:
+
+**Common Applications of Gibbs sampling: **
+
+Basically Gibbs sampling can be used to sample in a situation where you know the distribution of some given parameters but you want the marginal inference.
+
+**Application in Medicine:**
+
+**Application in Bioinformatics:**
 
 **MULITPLE ALIGNMENT USING GIBBS SAMPLING:** 
 
