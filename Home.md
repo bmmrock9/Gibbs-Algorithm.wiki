@@ -11,7 +11,7 @@ Gibbs Algorithm is for Sampling the where direct sampling techniques from the po
 **Markov Chain**
 Markov chain is a mathematical model for stochastic systems whose states, discrete or continuous, are governed by a transition probability. The current state in a Markov chain only depends on the most recent previous states, e.g. for a 1st order Markov chain
      
-             ** xt|xt-1,.....,x0 ~ P(xt|xt-1,.....,x0) =P(xt|xt-1)**
+             xt|xt-1,.....,x0 ~ P(xt|xt-1,.....,x0) =P(xt|xt-1)
 
 TheMarkovianpropertymeans “locality” in space or time, such as Markov random fields and Markov chain. Indeed, a discrete time Markov chain can be viewed as a special case of the Markov random fields (causal and 1-dimensional).
 AMarkov chain is often denoted by (Ω, ν, K)for state space, initial and transition prob.
