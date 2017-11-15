@@ -16,6 +16,7 @@ Gibbs sampling is named after the physicist Josiah Willard Gibbs, in reference t
 Gibbs sampling is applicable when the joint distribution is not known explicitly or is difficult to sample from directly, but the conditional distribution of each variable is known and is easy (or at least, easier) to sample from. The Gibbs sampling algorithm generates an instance from the distribution of each variable in turn, conditional on the current values of the other variables. It can be shown (see, for example, Gelman et al. 1995) that the sequence of samples constitutes a Markov chain, and the stationary distribution of that Markov chain is just the sought-after joint distribution.
 
 Gibbs sampling is particularly well-adapted to sampling the posterior distribution of a Bayesian network, since Bayesian networks are typically specified as a collection of conditional distributions.
+
 **Algorithm:**
 Steps in Gibbs sampling are..
 Formally, the algorithm proceeds as follows, where θ consists of k blocks θ1,θ2,...,θk: at iteration (t)
@@ -34,6 +35,7 @@ Sample y1 ∼p(y|x1), that is, from the conditional distribution Y |X =x1.
 Sample y2 ∼p(y|x2), that is, from the conditional distribution Y |X =x2.
 	Current state: (x2,y2) . . . 
 Repeat iterations 1 and 2, M times 
+
 **Example:**
 
 **Applications:**
