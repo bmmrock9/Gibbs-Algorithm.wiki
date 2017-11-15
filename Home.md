@@ -1,16 +1,20 @@
 Welcome to the Gibbs-Algorithm wiki!
 
 **Abstract:**
+
 Gibbs sampler becomes extremely popular statistical tool now a days for both applied and theoretical work.Here in this article we simply gives how and why Gibbs sampler works.Also we will provide the sample code with different research article related to the Gibbs sampler. We will discuss some important applications of it.
 
 **Introduction**
+
 Gibbs Algorithm is for Sampling the where direct sampling techniques from the posterior is not possible.It is extremely useful for sampling multidimensional distributions.The basic problem of sampling is how to obtain samples from a probability distribution p(z).The beauty of Gibbs sampling is that it simpliﬁes a complex high-dimensional problem by breaking it down into simple, low-dimensional problems.Gibbs algorithm is basically based on MCMC(Markov Chain Monte Carlo) strategy, so we have to understand MCMC first.
 
 **MCMC(Markov Chain Monte Carlo):**
+
 MCMC is a general purpose technique for generating fair samples from a probability in high-dimensional space, using random numbers (dice) drawn from uniform probability in certain range.A Markov chain is designed to have π(x)being its stationary (or invariant) probability.
 
 
 **Markov Chain**
+
 Markov chain is a mathematical model for stochastic systems whose states, discrete or continuous, are governed by a transition probability. The current state in a Markov chain only depends on the most recent previous states, e.g. for a 1st order Markov chain
      
              xt|xt-1,.....,x0 ~ P(xt|xt-1,.....,x0) =P(xt|xt-1)
@@ -20,47 +24,65 @@ AMarkov chain is often denoted by (Ω, ν, K)for state space, initial and trans
 
 
 **Monte Carlo**
+
 Monte Carlois a small hillside town in Monaco (near Italy) with casino since 1865 like Los Vegas in the US. It was picked by a physicist Fermi (Italianborn American) who was among the first using the sampling techniques in his effort building the first manmade nuclear reactors in 1942.
 
 ****Markov Chain Monte Carlo****
+
 MCMC is a general purpose technique for generating fair samples from a probability in high-dimensional space, using random numbers (dice) drawn from uniform probability in certain range.A Markov chain is designed to have π(x) being its stationary (or invariant) probability.
 
 
 
 **Gibbs Sampling Requirements:**
+
 The first requirement for the Gibbs sampler is the observ- able data. The observed data will be denoted Y. In the gen- eral case of the Gibbs sampler, the observed data remains constant throughout. Gibbs sampling requires a vector of parameters of interest that are initially unknown. These pa-rameters will be denoted by the vector . Nuisance parame- ters, , are also initially unknown. The goal of Gibbs sam- pling is to find estimates for the parameters of interest in order to determine how well the observable data fits the model of interest, and also whether or not data independent of the observed data fits the model described by the ob- served data.
 
 Gibbs sampling requires an initial starting point for the pa- rameters. Then, one at a time, a value for each parameter of interest is sampled given values for the other parameters and data. Once all of the parameters of interest have been sam- pled, the nuisance parameters are sampled given the pa- rameters of interest and the observed data. At this point, the process is started over. The power of Gibbs sampling is that the joint distribution of the parameters will converge to the joint probability of the parameters given the observed data.
 
 **History:**
+
 Gibbs sampling is named after the physicist Josiah Willard Gibbs, in reference to an analogy between the sampling algorithm and statistical physics. The algorithm was described by brothers Stuart and Donald Geman in 1984, some eight decades after the death of Gibbs.In its basic version, Gibbs sampling is a special case of the Metropolis–Hastings algorithm. However, in its extended versions (see below), it can be considered a general framework for sampling from a large set of variables by sampling each variable (or in some cases, each group of variables) in turn, and can incorporate the Metropolis–Hastings algorithm (or more sophisticated methods such as slice sampling, adaptive rejection sampling and adaptive rejection Metropolis algorithms) to implement one or more of the sampling steps.
 Gibbs sampling is applicable when the joint distribution is not known explicitly or is difficult to sample from directly, but the conditional distribution of each variable is known and is easy (or at least, easier) to sample from. The Gibbs sampling algorithm generates an instance from the distribution of each variable in turn, conditional on the current values of the other variables. It can be shown (see, for example, Gelman et al. 1995) that the sequence of samples constitutes a Markov chain, and the stationary distribution of that Markov chain is just the sought-after joint distribution.
 
 Gibbs sampling is particularly well-adapted to sampling the posterior distribution of a Bayesian network, since Bayesian networks are typically specified as a collection of conditional distributions.
 
 **Algorithm:**
+
 Steps in Gibbs sampling are..
+
 Formally, the algorithm proceeds as follows, where θ consists of k blocks θ1,θ2,...,θk: at iteration (t)
+
 Draw θ(t+1) 1 from p(θ1|θ(t) 2 ,θ(t) 3 ,...,θ(t) k )
-Draw θ(t+1) 2 from p(θ2|θ(t+1) 1 ,θ(t) 3 ,...,θ(t) k )
-...
+
+Draw θ(t+1) 2 from p(θ2|θ(t+1) 1 ,θ(t) 3 ,...,θ(t) k )..
+
 This completes one iteration of the Gibbs sampler, thereby producing one draw θ(t+1); the above process is then repeated many times
-The distribution p(θ1|θ(t) 2 ,θ(t) 3 ,...,θ(t) k ) is known as the full conditional distribution of θ1
-Set (x0,y0) to some starting value. 
+
+The distribution p(θ1|θ(t) 2 ,θ(t) 3 ,...,θ(t) k ) is known as the full conditional distribution of θ1 Set (x0,y0) to some starting value. 
+
 Sample x1 ∼p(x|y0), that is, from the conditional distribution X |Y =y0. 
-	Current state: (x1,y0) 
+	
+        Current state: (x1,y0) 
+
 Sample y1 ∼p(y|x1), that is, from the conditional distribution Y |X =x1. 
-	Current state: (x1,y1) 
-2. Sample x2 ∼p(x|y1), that is, from the conditional distribution X |Y =y1.
-	Current state: (x2,y1) 
+	
+        Current state: (x1,y1) 
+
+Sample x2 ∼p(x|y1), that is, from the conditional distribution X |Y =y1.
+	
+        Current state: (x2,y1) 
+
 Sample y2 ∼p(y|x2), that is, from the conditional distribution Y |X =x2.
-	Current state: (x2,y2) . . . 
+	
+        Current state: (x2,y2) . . . 
 Repeat iterations 1 and 2, M times 
 
 **Properties Of Gibbs Sampling**
+
 While Gibbs sampling can be an effective means of deter- mining common motif patterns, it is important to keep in mind some of its properties in order to ensure proper use and analysis of results. The Gibbs sampler requires relatively large sets (on the order of 15 or more sequences) for weakly conserved patterns to reach statistical significance. Gibbs sampling is a heuristic and not an exhaustive search, so you are not guaranteed to reach an optimal value. How- ever, the sampling approach allows motif detection to move away from locally optimal solutions unlike expectation maximization approaches. In order for motifs to be detected, the user must specify an estimate for the width of the motifs, and how many motifs should be detected for the algorithm to perform the best. Gibbs sampling allows the user to view sub optimal results which may in themselves be meaningful. This approach is fast and sensitive, generally finding an optimized local alignment model for N sequences in N-linear time.
 
 **Example:**
+
 A very good sample selection model is explained in below link with a suitable numerical and proper explanation. 
 
 http://www.computer-services.e.u-tokyo.ac.jp/p/cemano/research/DP/documents/coe-f-167.pdf
@@ -72,6 +94,7 @@ Application in Medicine:
 Application in Bioinformatics:
 
 **MULITPLE ALIGNMENT USING GIBBS SAMPLING:** 
+
 One application of Gibbs sampling useful in computational molecular biology is the detection and alignment of locally conserved regions (motifs) in sequences of amino acids or
 nucleic acids assuming no prior information in the patterns or motifs (Thompson et al., 2003; Neuwald et al., 1995; Lawrence et al., 1993). Gibbs sampling strategies claim to be fast and sensitive, avoiding the problem that EM algo- rithms fall into as far as getting trapped by local optima. As an example, a set of 29 DNA sequences have been provided. These sequences contain sequences necessary for recogni- tion by erythroid transcription factors, most notably a six nucleotide GATA binding site.
 
