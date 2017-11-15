@@ -23,6 +23,8 @@ AMarkov chain is often denoted by (Ω, ν, K)for state space, initial and trans
 Monte Carlois a small hillside town in Monaco (near Italy) with casino since 1865 like Los Vegas in the US. It was picked by a physicist Fermi (Italianborn American) who was among the first using the sampling techniques in his effort building the first manmade nuclear reactors in 1942.
 
 ****Markov Chain Monte Carlo****
+MCMC is a general purpose technique for generating fair samples from a probability in high-dimensional space, using random numbers (dice) drawn from uniform probability in certain range.A Markov chain is designed to have π(x) being its stationary (or invariant) probability.
+
 
 
 **Gibbs Sampling Requirements:**
