@@ -113,9 +113,16 @@ nucleic acids assuming no prior information in the patterns or motifs (Thompson 
 
 **Resources**
 
-Allot of things about gibbs sampling has been explained very well in the wikipedia page https://en.wikipedia.org/wiki/Gibbs_sampling other important resources about Gibbs sampling are....
+Allot of things about gibbs sampling has been explained very well in the wikipedia page 
+
+https://en.wikipedia.org/wiki/Gibbs_sampling 
+
+other important resources about Gibbs sampling are....
+
 https://www.youtube.com/watch?v=a_08GKWHFWo&t=52s (Well Defined vedio of basics of Gibbs Sampling)
+
 For a good understanding of Gibbs algorithm it is very important to understand markov chain monte carlo algorithm which is explained in below link properly please refer.
+
 https://www.youtube.com/watch?v=vTUwEu53uzs 
 
 **Python Code for Gibbs Sampler**
@@ -188,6 +195,64 @@ void main()
 
 }
 
+**Java Code**
+
+import java.util.*;
+
+import cern.jet.random.tdouble.*;
+
+import cern.jet.random.tdouble.engine.*;
+ 
+class Gibbs
+
+{
+ 
+    public static void main(String[] arg)
+
+    {
+
+    int N=50000;
+
+    int thin=1000;
+
+    DoubleRandomEngine rngEngine=new DoubleMersenneTwister(new Date());
+
+    Normal rngN=new Normal(0.0,1.0,rngEngine);
+
+    Gamma rngG=new Gamma(1.0,1.0,rngEngine);
+
+    double x=0;
+
+    double y=0;
+
+    System.out.println("Iter x y");
+
+    for (int i=0;i<N;i++) {
+
+        for (int j=0;j<thin;j++) {
+
+        x=rngG.nextDouble(3.0,y*y+4);
+
+        y=rngN.nextDouble(1.0/(x+1),1.0/Math.sqrt(2*x+2));
+
+        }
+
+        System.out.println(i+" "+x+" "+y);
+
+    }
+
+    }
+ 
+}
 
 **References**
 
+1. https://en.wikipedia.org/wiki/Gibbs_sampling
+
+2. https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm
+
+3. Youtube.com
+
+4. Chib, S., & Greenberg, E. (1995). Understanding the metropolis-hastings algorithm. The american statistician, 49(4), 327-335.
+
+5. Elementary uses of the gibbs sampler, Applications to the medical screening test by Eric A. Suess, Christopher. M phraser
