@@ -19,13 +19,13 @@ Markov chain is a mathematical model for stochastic systems whose states, discre
      
              xt|xt-1,.....,x0 ~ P(xt|xt-1,.....,x0) =P(xt|xt-1)
 
-TheMarkovianpropertymeans “locality” in space or time, such as Markov random fields and Markov chain. Indeed, a discrete time Markov chain can be viewed as a special case of the Markov random fields (causal and 1-dimensional).
+TheMarkovian property means “locality” in space or time, such as Markov random fields and Markov chain. Indeed, a discrete time Markov chain can be viewed as a special case of the Markov random fields (causal and 1-dimensional).
 AMarkov chain is often denoted by (Ω, ν, K)for state space, initial and transition prob.
 
 
 **Monte Carlo**
 
-Monte Carlois a small hillside town in Monaco (near Italy) with casino since 1865 like Los Vegas in the US. It was picked by a physicist Fermi (Italianborn American) who was among the first using the sampling techniques in his effort building the first manmade nuclear reactors in 1942.
+Monte Carlo is a small hillside town in Monaco (near Italy) with casino since 1865 like Los Vegas in the US. It was picked by a physicist Fermi (Italian born American) who was among the first using the sampling techniques in his effort building the first man made nuclear reactors in 1942.
 
 ****Markov Chain Monte Carlo****
 
