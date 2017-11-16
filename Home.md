@@ -113,5 +113,10 @@ nucleic acids assuming no prior information in the patterns or motifs (Thompson 
 
 **Resources**
 
+Allot of things about gibbs sampling has been explained very well in the wikipedia page https://en.wikipedia.org/wiki/Gibbs_sampling other important resources about Gibbs sampling are....
+https://www.youtube.com/watch?v=a_08GKWHFWo&t=52s (Well Defined vedio of basics of Gibbs Sampling)
+For a good understanding of Gibbs algorithm it is very important to understand markov chain monte carlo algorithm which is explained in below link properly please refer.
+https://www.youtube.com/watch?v=vTUwEu53uzs 
+
 **References**
 
