@@ -96,6 +96,10 @@ Basically Gibbs sampling can be used to sample in a situation where you know the
 
 **Application in Medicine:**
 
+In following link i am providing and link of article where applications of Gibbs sampling in medicine is explained in detail.They have reviewed the gibbs sampling, involving longitudinal, spatial, covariate measurement and survival models. Applications in immunology, pharmacology, transplantation, cancer screening, industrial epidemiology and genetic epidemiology are discussed.
+
+http://www.jstor.org/stable/2346065
+
 **Application in Bioinformatics:**
 
 **MULITPLE ALIGNMENT USING GIBBS SAMPLING:** 
