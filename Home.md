@@ -112,7 +112,6 @@ Over the last 8 years, microarray experiments have become the standard procedure
 
 One application of Gibbs sampling useful in computational molecular biology is the detection and alignment of locally conserved regions (motifs) in sequences of amino acids or nucleic acids assuming no prior information in the patterns or motifs (Thompson et al., 2003; Neuwald et al., 1995; Lawrence et al., 1993). Gibbs sampling strategies claim to be fast and sensitive, avoiding the problem that EM Algorithms fall into as far as getting trapped by local optima. As an example, a set of 29 DNA sequences have been provided. These sequences contain sequences necessary for recogni- tion by erythroid transcription factors, most notably a six nucleotide GATA binding site.
 
-**Discussion**
 
 **Landmark Research in Gibbs Algorithm**
 
